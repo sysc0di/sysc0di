@@ -1,34 +1,34 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+sysc0di;Kod+yaz%C4%B1yorum%2C+sistem+k%C4%B1r%C4%B1yorum+(etik+olarak);%7C+segfault+benim+arkada%C5%9F%C4%B1m+%7C" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+sysc0di;I+write+code%2C+I+break+systems+(ethically);%7C+segfault+is+my+friend+%7C" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=sysc0di&label=Profil+Ziyareti&color=00ff9c&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=sysc0di&label=Profile+Views&color=00ff9c&style=for-the-badge" />
 <img src="https://img.shields.io/github/followers/sysc0di?style=for-the-badge&logo=github&color=0d1117&labelColor=00ff9c" />
 
 </div>
 
 ---
 
-### 👾 Hakkımda
+### 👾 About Me
 
 ```c
 #include <stdio.h>
 
 int main(void) {
-    printf("Merhaba, ben sysc0di 👋\n");
-    printf("Sistemin altını üstüne getirmeyi severim.\n");
-    return 0; // kahve bitene kadar
+    printf("Hi, I'm sysc0di 👋\n");
+    printf("I like turning systems inside out.\n");
+    return 0; // until the coffee runs out
 }
 ```
 
-- 🔭 Şu an: **bir şeyler kurcalıyorum**
-- 🌱 Öğreniyorum: **Rust, düşük seviye sistemler, güvenlik**
-- 💬 Bana sor: **Linux, otomasyon, "bu neden çalışmıyor?"**
-- ⚡ Fun fact: **"Çalışıyor, dokunma" ekibi üyesiyim**
+- 🔭 Currently: **tinkering with things I probably shouldn't**
+- 🌱 Learning: **Rust, low-level systems, security**
+- 💬 Ask me about: **Linux, automation, "why isn't this working?"**
+- ⚡ Fun fact: **proud member of the "it works, don't touch it" team**
 
 ---
 
-### 🛠️ Cephanelik
+### 🛠️ Arsenal
 
 <div align="center">
 
@@ -44,7 +44,7 @@ int main(void) {
 
 ---
 
-### 📊 İstatistikler
+### 📊 Stats
 
 <div align="center">
 
@@ -57,19 +57,19 @@ int main(void) {
 
 ---
 
-### 🏆 Yılan Oyunu (commit'lerin yiyor)
+### 🐍 Snake Game (fueled by my commits)
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/sysc0di/sysc0di/output/github-contribution-grid-snake-dark.svg" />
 </div>
 
-> 🐍 Bunun çalışması için repoya Platane/snk GitHub Action'ı eklemen lazım. İstersen workflow'unu da yazarım.
+> 🐍 This needs the Platane/snk GitHub Action set up in the repo. Want me to write the workflow too?
 
 ---
 
 <div align="center">
 
-### 📫 Ulaş
+### 📫 Get in Touch
 
 [![GitHub](https://img.shields.io/badge/GitHub-sysc0di-0d1117?style=for-the-badge&logo=github)](https://github.com/sysc0di)
 
